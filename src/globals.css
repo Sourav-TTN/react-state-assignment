@@ -1,0 +1,20 @@
+*,
+html,
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  padding: 2rem;
+}
+
+p {
+  font-size: 2rem;
+}
+
+input[type="checkbox"] {
+  height: 20px;
+  width: 20px;
+}
